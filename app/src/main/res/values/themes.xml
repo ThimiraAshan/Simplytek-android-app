@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.SmartShopMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary (Main Blue) -->
+        <item name="colorPrimary">#1976D2</item> <!-- Main Blue -->
+        <item name="colorPrimaryVariant">#0D47A1</item> <!-- Dark Blue -->
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary (Light Blue Accent) -->
+        <item name="colorSecondary">#42A5F5</item> <!-- Light Blue -->
+        <item name="colorSecondaryVariant">#1E88E5</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Accent -->
+        <item name="colorAccent">#64B5F6</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnBackground">@color/black</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <!-- Status & Navigation Bars -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">?attr/colorPrimaryVariant</item>
+
+    </style>
+
+    <!-- Circle Image Style -->
+    <style name="circleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Final Theme -->
+    <style name="Theme.SmartShopMobile" parent="Base.Theme.SmartShopMobile" />
+
+</resources>

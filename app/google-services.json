@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444248668131",
+    "project_id": "simplytek-17b8f",
+    "storage_bucket": "simplytek-17b8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444248668131:android:7f3a666f21e2db9fd7d2d6",
+        "android_client_info": {
+          "package_name": "com.ashan.simplytek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4SxM3A75hBvwK65KVSbSGhtucqSpC8Nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
